@@ -20,3 +20,9 @@ Each folder keeps the license of its source. Full details: `docs/licenses.md` in
   - DENTEX (Hamamci et al., arXiv:2305.19112; MICCAI 2023), CC BY-NC-SA 4.0 (non-commercial; derived images keep the same license).
   - Annotated OPG Dataset (Khurshid Z, Waqas M, Faridoon F, Porntaveetus T, Trachoo V; Mendeley Data v1, 2025,
     doi:10.17632/mdvs6mjgf2.1), CC BY 4.0; converted to WebP.
+  - `gym/periapical-intraoral/`: Intraoral Radiographic Database for Periapical Lesions, Restorations, and Tooth
+    Decay Detection (Mendeley Data v1, doi:10.17632/znby8r7bvc.1), CC BY 4.0; scaled to ≤1400 px, converted to WebP.
+  - `gym/bitewing-caries/`: Tichý A, Kunt L, Nagyová V, Kybic J. Dental caries in bitewing radiographs
+    (Mendeley Data v1, doi:10.17632/4fbdxs7s7w.1), CC BY-NC 3.0 (non-commercial); converted to WebP.
+  - `gym/aariz/`: 'Aariz cephalometric dataset (Khalid MA et al., Scientific Data 2025; Figshare
+    doi:10.6084/m9.figshare.27986417), CC BY 4.0; scaled to ≤1400 px, converted to WebP.
